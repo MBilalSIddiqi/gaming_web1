@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Initiate Transmission | Contact SleekGamer</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+    <style>
+        .page-header {
+            padding: 8rem 0 4rem;
+            background: linear-gradient(180deg, rgba(187, 134, 252, 0.05) 0%, transparent 100%);
+        }
+
+        .contact-layout {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 6rem;
+            margin-top: 4rem;
+        }
+
+        .form-group {
+            margin-bottom: 2rem;
+        }
+
+        .form-group label {
+            display: block;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.75rem;
+            color: var(--accent-purple);
+            margin-bottom: 1rem;
+            letter-spacing: 0.1em;
+        }
+
+        .form-group input, .form-group textarea {
+            width: 100%;
+            padding: 1rem;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid var(--glass-border);
+            border-radius: 4px;
+            color: var(--white);
+            font-family: inherit;
+            font-size: 1rem;
+            transition: var(--transition-sleek);
+        }
+
+        .form-group input:focus, .form-group textarea:focus {
+            outline: none;
+            border-color: var(--accent-purple);
+            background: rgba(187, 134, 252, 0.05);
+            box-shadow: 0 0 15px rgba(187, 134, 252, 0.2);
+        }
+
+        .contact-method {
+            margin-bottom: 3rem;
+        }
+
+        .contact-method h4 {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.8rem;
+            color: var(--text-muted);
+            margin-bottom: 0.5rem;
+        }
+
+        .contact-method p {
+            font-size: 1.2rem;
+            font-weight: 700;
+        }
+
+        @media (max-width: 900px) {
+            .contact-layout { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">SLEEK<span>GAMER</span></a>
+                <div class="nav-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <span style="font-family: 'JetBrains Mono', monospace; color: var(--accent-purple);">// NODE: CONNECTION_ESTABLISHED</span>
+                <h1 style="margin-top: 1rem;">Initiate Transmission</h1>
+                <p style="color: var(--text-muted); max-width: 600px;">Ready to start a high-stakes project or just want to discuss the future of digital design? Reach out below.</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="contact-layout">
+                    <div>
+                        <h2 style="text-align: left; margin-bottom: 3rem;">Access Points</h2>
+                        
+                        <div class="contact-method">
+                            <h4>// ENCRYPTED_MAIL</h4>
+                            <p>terminal@sleekgamer.io</p>
+                        </div>
+
+                        <div class="contact-method">
+                            <h4>// SECURE_LINE</h4>
+                            <p>+1 (555) 010-SLK1</p>
+                        </div>
+
+                        <div class="contact-method">
+                            <h4>// DIGITAL_HQ</h4>
+                            <p>Global Decentralized Network</p>
+                        </div>
+
+                        <div style="margin-top: 4rem;">
+                            <span class="stat-badge">CURRENT_AVAILABILITY: HIGH</span>
+                            <p style="font-size: 0.9rem; opacity: 0.7;">Average response time: &lt; 24 cycles.</p>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <form id="gamingContactForm">
+                            <div class="form-group">
+                                <label>USER_ID</label>
+                                <input type="text" required placeholder="Enter your name">
+                            </div>
+                            <div class="form-group">
+                                <label>RETURN_PATH</label>
+                                <input type="email" required placeholder="Enter your email">
+                            </div>
+                            <div class="form-group">
+                                <label>SUBJECT_LINE</label>
+                                <input type="text" placeholder="Project inquiry">
+                            </div>
+                            <div class="form-group">
+                                <label>DATA_STREAM</label>
+                                <textarea rows="5" required placeholder="Transmit your message..."></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary" style="width: 100%;">START_TRANSMISSION</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <a href="index.html" class="footer-logo">SLEEKGAMER</a>
+            <div class="social-links">
+                <a href="#">TWITCH</a>
+                <a href="#">DISCORD</a>
+                <a href="#">GITHUB</a>
+                <a href="#">DRIBBBLE</a>
+            </div>
+            <p class="copyright">BY EXECUTING THIS SITE, YOU AGREE TO THE PROTOCOLS OF THE GRID. &copy; 2026 SLEEKGAMER PORTFOLIO.</p>
+            <p style="font-size: 0.8rem; opacity: 0.6; margin-top: 0.5rem;">Note: This is a demo website created for example purposes only.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

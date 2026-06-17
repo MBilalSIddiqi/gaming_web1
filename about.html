@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Architect | About SleekGamer</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+    <style>
+        .page-header {
+            padding: 8rem 0 4rem;
+            background: linear-gradient(180deg, rgba(187, 134, 252, 0.05) 0%, transparent 100%);
+        }
+
+        .about-layout {
+            display: grid;
+            grid-template-columns: 1fr 1.5fr;
+            gap: 6rem;
+            align-items: center;
+        }
+
+        .profile-img {
+            height: 500px;
+            background: #1a1a1a;
+            border: 1px solid var(--accent-purple);
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .profile-img::after {
+            content: '';
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            width: 100%;
+            height: 100%;
+            border: 1px solid rgba(187, 134, 252, 0.2);
+            z-index: -1;
+        }
+
+        .skill-bar {
+            margin-bottom: 2rem;
+        }
+
+        .skill-info {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 0.5rem;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.8rem;
+        }
+
+        .progress-bg {
+            height: 4px;
+            background: rgba(255, 255, 255, 0.1);
+            position: relative;
+        }
+
+        .progress-fill {
+            height: 100%;
+            background: var(--accent-purple);
+            box-shadow: 0 0 10px var(--accent-purple);
+        }
+
+        @media (max-width: 900px) {
+            .about-layout { grid-template-columns: 1fr; }
+            .profile-img { height: 350px; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">SLEEK<span>GAMER</span></a>
+                <div class="nav-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="about.html" class="active">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <span style="font-family: 'JetBrains Mono', monospace; color: var(--accent-purple);">// IDENTITY_VERIFIED: ARCHITECT_X</span>
+                <h1 style="margin-top: 1rem;">The Architect</h1>
+                <p style="color: var(--text-muted); max-width: 600px;">A multidisciplinary designer and engineer focused on the intersection of gaming, technology, and human experience.</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="about-layout">
+                    <div class="profile-img">
+                        <span style="font-family: 'JetBrains Mono', monospace; color: rgba(255,255,255,0.1); font-size: 5rem; font-weight: 900;">X</span>
+                    </div>
+                    <div>
+                        <h2 style="text-align: left; margin-bottom: 2rem;">Digital DNA</h2>
+                        <p style="margin-bottom: 1.5rem;">I've spent the last decade building high-performance interfaces for the gaming industry. My approach combines technical rigor with high-impact aesthetics, ensuring that every pixel serves a purpose.</p>
+                        <p style="margin-bottom: 3rem;">Based in the digital cloud, I work with studios and tech giants to push the boundaries of what's possible in a browser.</p>
+                        
+                        <div class="skills">
+                            <div class="skill-bar">
+                                <div class="skill-info"><span>UI/UX_DESIGN</span><span>95%</span></div>
+                                <div class="progress-bg"><div class="progress-fill" style="width: 95%;"></div></div>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-info"><span>FRONTEND_ENGINEERING</span><span>90%</span></div>
+                                <div class="progress-bg"><div class="progress-fill" style="width: 90%;"></div></div>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-info"><span>MOTION_GRAPHICS</span><span>85%</span></div>
+                                <div class="progress-bg"><div class="progress-fill" style="width: 85%;"></div></div>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-info"><span>3D_MODELING</span><span>70%</span></div>
+                                <div class="progress-bg"><div class="progress-fill" style="width: 70%;"></div></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section bg-fresh" style="background: rgba(187, 134, 252, 0.02); border-radius: 20px;">
+            <div class="container">
+                <h2 style="margin-bottom: 4rem;">System History</h2>
+                <div class="grid">
+                    <div class="card">
+                        <span class="stat-badge">2023 - PRESENT</span>
+                        <h3>Lead Architect @ Nova</h3>
+                        <p style="color: var(--text-muted); font-size: 0.9rem;">Heading the design system for a next-gen cloud gaming platform.</p>
+                    </div>
+                    <div class="card">
+                        <span class="stat-badge">2020 - 2023</span>
+                        <h3>Senior Engineer @ Void</h3>
+                        <p style="color: var(--text-muted); font-size: 0.9rem;">Developed low-latency physics simulations for indie game engines.</p>
+                    </div>
+                    <div class="card">
+                        <span class="stat-badge">2018 - 2020</span>
+                        <h3>UI Designer @ Cyber</h3>
+                        <p style="color: var(--text-muted); font-size: 0.9rem;">Crafted immersive HUDs for competitive esports titles.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <a href="index.html" class="footer-logo">SLEEKGAMER</a>
+            <div class="social-links">
+                <a href="#">TWITCH</a>
+                <a href="#">DISCORD</a>
+                <a href="#">GITHUB</a>
+                <a href="#">DRIBBBLE</a>
+            </div>
+            <p class="copyright">BY EXECUTING THIS SITE, YOU AGREE TO THE PROTOCOLS OF THE GRID. &copy; 2026 SLEEKGAMER PORTFOLIO.</p>
+            <p style="font-size: 0.8rem; opacity: 0.6; margin-top: 0.5rem;">Note: This is a demo website created for example purposes only.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SleekGamer | Creative Portfolio & Design</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+    <style>
+        .hero {
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            position: relative;
+            background: radial-gradient(circle at 80% 20%, rgba(187, 134, 252, 0.1) 0%, transparent 40%);
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, var(--bg-dark) 20%, transparent 100%);
+            z-index: 1;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            max-width: 800px;
+        }
+
+        .hero h1 {
+            font-size: clamp(3rem, 10vw, 5rem);
+            line-height: 1;
+            margin-bottom: 2rem;
+            background: linear-gradient(90deg, var(--white) 0%, var(--accent-purple) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero p {
+            font-size: 1.25rem;
+            color: var(--text-muted);
+            margin-bottom: 3rem;
+            font-family: 'JetBrains Mono', monospace;
+        }
+
+        .featured-projects {
+            background: linear-gradient(180deg, var(--bg-dark) 0%, #1a1a1a 100%);
+        }
+
+        .project-preview {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 3rem;
+        }
+
+        .stat-badge {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.8rem;
+            color: var(--accent-purple);
+            margin-bottom: 1rem;
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">SLEEK<span>GAMER</span></a>
+                <div class="nav-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <span class="stat-badge">// STATUS: READY_TO_PLAY</span>
+                    <h1>Level up your digital presence.</h1>
+                    <p>High-impact design and development for the next generation of gaming and creative platforms.</p>
+                    <div style="display: flex; gap: 1.5rem;">
+                        <a href="projects.html" class="btn btn-primary">View Portfolio</a>
+                        <a href="contact.html" class="btn btn-outline">Start Project</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section featured-projects">
+            <div class="container">
+                <div style="margin-bottom: 4rem;">
+                    <h2>Featured Work</h2>
+                    <p style="color: var(--text-muted);">A glimpse into the vault of creative engineering.</p>
+                </div>
+                
+                <div class="grid">
+                    <div class="card">
+                        <span class="stat-badge">PROJECT_01 // UI_DESIGN</span>
+                        <h3>Nexus Interface</h3>
+                        <p style="margin-bottom: 2rem; color: var(--text-muted);">A glassmorphic dashboard for high-performance esports team management.</p>
+                        <a href="projects.html" style="color: var(--accent-purple); font-weight: 700; font-size: 0.9rem;">VIEW DETAILS →</a>
+                    </div>
+                    <div class="card">
+                        <span class="stat-badge">PROJECT_02 // BRANDING</span>
+                        <h3>Shadow Protocol</h3>
+                        <p style="margin-bottom: 2rem; color: var(--text-muted);">Futuristic brand identity for a stealth-focused indie game studio.</p>
+                        <a href="projects.html" style="color: var(--accent-purple); font-weight: 700; font-size: 0.9rem;">VIEW DETAILS →</a>
+                    </div>
+                    <div class="card">
+                        <span class="stat-badge">PROJECT_03 // WEB_DEV</span>
+                        <h3>Titan Engine</h3>
+                        <p style="margin-bottom: 2rem; color: var(--text-muted);">A blazing fast, React-based web portal for the Titan physics engine.</p>
+                        <a href="projects.html" style="color: var(--accent-purple); font-weight: 700; font-size: 0.9rem;">VIEW DETAILS →</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container" style="text-align: center;">
+                <h2 style="margin-bottom: 1.5rem;">The Cyber Advantage</h2>
+                <p style="max-width: 600px; margin: 0 auto 4rem; color: var(--text-muted);">Harnessing the power of modern frameworks and cutting-edge aesthetics to deliver immersive experiences.</p>
+                
+                <div class="grid">
+                    <div style="padding: 2rem;">
+                        <span style="font-size: 3rem; margin-bottom: 1rem; display: block;">⚡</span>
+                        <h4>Ultra Performance</h4>
+                        <p style="color: var(--text-muted); font-size: 0.9rem;">Optimized for speed and high frame-rate interactions across all platforms.</p>
+                    </div>
+                    <div style="padding: 2rem;">
+                        <span style="font-size: 3rem; margin-bottom: 1rem; display: block;">🧿</span>
+                        <h4>Immersive Visuals</h4>
+                        <p style="color: var(--text-muted); font-size: 0.9rem;">Glassmorphism, glow effects, and precision typography for maximum impact.</p>
+                    </div>
+                    <div style="padding: 2rem;">
+                        <span style="font-size: 3rem; margin-bottom: 1rem; display: block;">💎</span>
+                        <h4>Pixel Perfect</h4>
+                        <p style="color: var(--text-muted); font-size: 0.9rem;">Every margin, shadow, and transition crafted with surgical precision.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <a href="index.html" class="footer-logo">SLEEKGAMER</a>
+            <div class="social-links">
+                <a href="#">TWITCH</a>
+                <a href="#">DISCORD</a>
+                <a href="#">GITHUB</a>
+                <a href="#">DRIBBBLE</a>
+            </div>
+            <p class="copyright">BY EXECUTING THIS SITE, YOU AGREE TO THE PROTOCOLS OF THE GRID. &copy; 2026 SLEEKGAMER PORTFOLIO.</p>
+            <p style="font-size: 0.8rem; opacity: 0.6; margin-top: 0.5rem;">Note: This is a demo website created for example purposes only.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
